@@ -68,6 +68,6 @@ Single-Cycle CPU에서는 load 등의 긴 조합 경로가 타이밍 제약에 �
 
 ## 자료
 
-- [팀 발표 자료](https://docs.google.com/presentation/d/1dx39V54g26YiFuTDaLtVHyt-bsDZtylDVGxeWebt1m4/edit)
+- [팀 발표 자료(PDF)](docs/cpu_apb_uvm_presentation.pdf) · [Google Slides](https://docs.google.com/presentation/d/1dx39V54g26YiFuTDaLtVHyt-bsDZtylDVGxeWebt1m4/edit)
 - [제공된 코드 ZIP](https://drive.google.com/file/d/1HOn2-sD6uFcWTwFUy5pnhqBNOyklPd-z/view)
 
